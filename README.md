@@ -16,7 +16,7 @@ How can meaning stay fixed while expression changes completely?
 
 ---
 
-# Semantic Expression System
+## Overview
 
 **SES** is the short name for this project.
 
@@ -252,12 +252,12 @@ Semantic-Expression-System/
 │   ├── 01-definition.md ... 25 # Core Architecture Chapters (01–25)
 │   ├── schemas/                # Canonical TypeScript & JSON Interchange Schemas
 │   ├── conformance/            # Conformance Fixtures, Matrices, & Evaluation Plans
-│   └── examples/               # Worked Worked Examples & Reference Snippets
+│   └── examples/               # Worked examples and reference snippets
 ├── tools/                      # Conformance Validation & Resolution Suite (20 tools)
 ├── scripts/                    # Context Corpus Exporter (`gen-llms.py`)
 ├── work/                       # Operational Work Graph (`GRAPH.md`) & Issues (SES-001..SES-040)
 ├── evidence/                   # Empirical Verification Logs (`SES-xxx-evidence.json`)
-├── .agents/                    # Agent Package, Context Corpus (`llms.txt`), & Skills
+├── .agents/                    # Agent instructions and skills; generated context exports are omitted
 └── .github/workflows/          # CI Pipeline Automation (`ci.yml`)
 ```
 
@@ -274,7 +274,7 @@ Semantic-Expression-System/
 | ⚡️ [**`scripts/`**](./scripts) | Automation scripts including `gen-llms.py` context corpus generator |
 | 📊 [**`work/`**](./work) | Complete work graph tracking all 40 specification development issues |
 | 🧾 [**`evidence/`**](./evidence) | Audit ledger containing empirical verification results for all qualification claims |
-| 🤖 [**`.agents/`**](./.agents) | Agent package source, IEPE skills, and generated searchable corpus (`llms.txt`, `llms-full.txt`) |
+| 🤖 [**`.agents/`**](./.agents) | Agent instructions and IEPE skills; generated context exports are not committed |
 
 ---
 
