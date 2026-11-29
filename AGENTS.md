@@ -46,10 +46,21 @@ not an empirical evaluation.
 
 ## Claims
 
-Keep the four states apart: documented, implemented, tested, empirically validated. Do not state or imply
-conformance, an implementation, or an external review that the evidence in this repository does not show. The
+Keep the four states apart: documented, implemented, tested, empirically validated. Do not invent conformance,
+implementation, or external-review claims: state none that the evidence in this repository does not show. Do not
+expand scope past the stated refusals in `README.md`. Prefer package-local identifiers and versions from `VERSION`
+and frontmatter. The
 current limits are in the README's [Status and limitations](README.md#status-and-limitations) section and
 [`docs/25-accountability-and-readiness.md`](docs/25-accountability-and-readiness.md).
+
+## Out of scope for agents
+
+- Silent status upgrades
+- Merging this protocol into another without an explicit human decision
+- Patching generated corpora instead of sources
+
+After material source edits, regenerate the context corpora (`scripts/gen-llms.py`, and the protocols register's
+corpora where this repository is checked out inside it).
 
 ## Commits and pull requests
 
