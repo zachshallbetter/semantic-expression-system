@@ -242,7 +242,7 @@ The full specification is modularly organized in the [`docs/`](./docs) directory
 ```text
 Semantic-Expression-System/
 ├── INTENT.md                   # Originating System Intent & Design Mission
-├── AGENTS.md                   # Master Agent & Contributor Operating Contract
+├── AGENTS.md                   # Contributor Operating Contract
 ├── PROJECT_PROFILE.json        # IEPE Integration Profile & Authority Order
 ├── LICENSE                     # Apache-2.0 Open Source License
 ├── README.md                   # Top-level System Architecture & Index
@@ -257,7 +257,6 @@ Semantic-Expression-System/
 ├── scripts/                    # Context Corpus Exporter (`gen-llms.py`)
 ├── work/                       # Operational Work Graph (`GRAPH.md`) & Issues (SES-001..SES-040)
 ├── evidence/                   # Empirical Verification Logs (`SES-xxx-evidence.json`)
-├── .agents/                    # Agent instructions and skills; generated context exports are omitted
 └── .github/workflows/          # CI Pipeline Automation (`ci.yml`)
 ```
 
@@ -266,7 +265,7 @@ Semantic-Expression-System/
 | Path | Purpose & Contents |
 | :--- | :--- |
 | 📜 [**`INTENT.md`**](./INTENT.md) | Canonical statement of originating system intent and problem formulation |
-| 📜 [**`AGENTS.md`**](./AGENTS.md) | Operational and architectural contract for human and AI contributors |
+| 📜 [**`AGENTS.md`**](./AGENTS.md) | Operational and architectural contract for contributors |
 | 📋 [**`PROJECT_PROFILE.json`**](./PROJECT_PROFILE.json) | IEPE protocol metadata, evaluators, and protected action boundaries |
 | ⚖️ [**`LICENSE`**](./LICENSE) | Apache License 2.0 open-source license grant |
 | 📚 [**`docs/`**](./docs) | Formal specification chapters, TypeScript/JSON schemas, and conformance definitions |
@@ -274,7 +273,6 @@ Semantic-Expression-System/
 | ⚡️ [**`scripts/`**](./scripts) | Automation scripts including `gen-llms.py` context corpus generator |
 | 📊 [**`work/`**](./work) | Complete work graph tracking all 40 specification development issues |
 | 🧾 [**`evidence/`**](./evidence) | Audit ledger containing empirical verification results for all qualification claims |
-| 🤖 [**`.agents/`**](./.agents) | Agent instructions and IEPE skills; generated context exports are not committed |
 
 ---
 
