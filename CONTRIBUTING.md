@@ -17,7 +17,6 @@ needs fixture output is fed by `tools/resolve_reference_fixture.py`, as in that 
 - Update `docs/CHANGELOG.md` for a change to the specification, schemas or release metadata.
 - Commit titles are short and descriptive, with an optional prefix such as `docs:`, `feat:` or `ci:`, or an issue
   identifier such as `SES-041:`. Pull requests are merged by the maintainer.
-- Do not add AI assistant co-author trailers to commits.
 
 ## Security
 
